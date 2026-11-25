@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Star Editors | Video Editing Agency for Creators</title>
+  <meta
+    name="description"
+    content="All-Star Editors (ASE) is a video editing agency for content creators and brands. Talking-head and gaming editors focused on pacing, storytelling and retention."
+  />
+  <meta name="theme-color" content="#0b0a08" />
+
+  <!-- PLACEHOLDER: trocar a logo (favicon e og:image) quando a logo da agência estiver pronta -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png"
+  />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="All-Star Editors" />
+  <meta property="og:title" content="All-Star Editors | Video Editing Agency for Creators" />
+  <meta
+    property="og:description"
+    content="Talking-head and gaming video editors focused on pacing, storytelling and retention."
+  />
+  <meta
+    property="og:image"
+    content="https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png"
+  />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Aplica o tema salvo antes da primeira pintura (evita flash) -->
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      document.documentElement.setAttribute('data-theme', saved === 'day' ? 'day' : 'night');
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'night');
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&amp;family=Syne:wght@400;600;700;800&amp;display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

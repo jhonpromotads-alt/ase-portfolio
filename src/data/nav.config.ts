@@ -1,0 +1,11 @@
+import type { NavLink } from '../types/nav'
+
+// As âncoras abaixo passam a existir conforme as seções forem entregues (Etapas 2 e 3)
+export const NAV_LINKS: NavLink[] = [
+  { label: 'Work', href: '#work' },
+  { label: 'Services', href: '#services' },
+  { label: 'Team', href: '#team' },
+  { label: 'FAQ', href: '#faq' },
+]
+
+export const NAV_CTA: NavLink = { label: 'Get in touch', href: '#contact' }
