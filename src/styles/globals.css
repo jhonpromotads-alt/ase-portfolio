@@ -19,6 +19,11 @@
   --accent-glow:   rgba(212, 166, 42, 0.22);
   --accent-subtle: rgba(212, 166, 42, 0.10);
   --pulse:         #33f51f;
+  --bg-glass:      color-mix(in srgb, var(--bg) 90%, transparent);
+  --role-motion:         #6fa8ff;
+  --role-motion-subtle:  rgba(111, 168, 255, 0.14);
+  --role-thumb:          #ff7b72;
+  --role-thumb-subtle:   rgba(255, 123, 114, 0.14);
 }
 
 [data-theme="day"] {
@@ -35,6 +40,11 @@
   --accent-glow:   rgba(138, 97, 0, 0.18);
   --accent-subtle: rgba(138, 97, 0, 0.09);
   --pulse:         #1a9e0d;
+  --bg-glass:      color-mix(in srgb, var(--bg) 90%, transparent);
+  --role-motion:         #1f5fbf;
+  --role-motion-subtle:  rgba(31, 95, 191, 0.10);
+  --role-thumb:          #b42318;
+  --role-thumb-subtle:   rgba(180, 35, 24, 0.09);
 }
 
 /* ── BASE ── */

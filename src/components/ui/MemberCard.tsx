@@ -1,22 +1,34 @@
-import { CONTACT_LINKS } from '../../data/contact.config'
+import SocialIcon from './SocialIcon'
 import { NICHES } from '../../data/niches.config'
-import type { TeamMember } from '../../types/team'
+import { SOCIAL_LINKS } from '../../data/social.config'
+import type { MemberRole, TeamMember } from '../../types/team'
 
 interface Props {
   member: TeamMember
 }
 
+// Cor de cada função (tokens em globals.css, com versão day e night)
+const ROLE_STYLES: Record<MemberRole, string> = {
+  'Video Editor': 'bg-[var(--accent-subtle)] text-[var(--accent)]',
+  'Motion Designer': 'bg-[var(--role-motion-subtle)] text-[var(--role-motion)]',
+  Thumbmaker: 'bg-[var(--role-thumb-subtle)] text-[var(--role-thumb)]',
+}
+
 export default function MemberCard({ member }: Props) {
+  const social = member.social ?? SOCIAL_LINKS
+
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_12px_32px_var(--accent-glow)]">
-      <div className="flex aspect-square items-center justify-center bg-[var(--bg-surface)] p-10">
-        <img
-          src={member.photo}
-          alt={member.photoAlt}
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-contain opacity-80 transition-transform duration-500 group-hover:scale-105"
-        />
+      <div className="p-4 pb-0">
+        <div className="aspect-square overflow-hidden rounded-2xl bg-[var(--bg-surface)]">
+          <img
+            src={member.photo}
+            alt={member.photoAlt}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
       </div>
 
       <div className="flex flex-1 flex-col p-5">
@@ -28,32 +40,29 @@ export default function MemberCard({ member }: Props) {
         </h3>
 
         <ul className="mb-5 flex list-none flex-wrap gap-1.5">
-          {member.roles.map((role, i) => (
+          {member.roles.map((role) => (
             <li
               key={role}
-              className={`rounded px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.06em] ${
-                i === 0
-                  ? 'bg-[var(--accent-subtle)] text-[var(--accent)]'
-                  : 'bg-[var(--bg-surface)] text-[var(--fg-muted)]'
-              }`}
+              className={`rounded px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.06em] ${ROLE_STYLES[role]}`}
             >
               {role}
             </li>
           ))}
         </ul>
 
-        {CONTACT_LINKS.length > 0 && (
-          <ul className="mt-auto flex list-none flex-wrap gap-x-4">
-            {CONTACT_LINKS.map((link) => (
+        {social.length > 0 && (
+          <ul className="mt-auto flex list-none flex-wrap gap-2">
+            {social.map((link) => (
               <li key={link.id}>
                 <a
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${member.name} on ${link.label}`}
-                  className="inline-flex min-h-11 items-center font-syne text-xs font-semibold uppercase tracking-[0.12em] text-[var(--fg-muted)] transition-colors duration-200 hover:text-[var(--accent)]"
+                  title={link.label}
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border)] text-[var(--fg-muted)] transition-colors duration-200 hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
-                  {link.label}
+                  <SocialIcon name={link.icon} />
                 </a>
               </li>
             ))}

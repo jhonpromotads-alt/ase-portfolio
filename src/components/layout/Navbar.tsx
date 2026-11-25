@@ -58,7 +58,7 @@ export default function Navbar({ niche }: Props) {
       transition={{ duration: 0.5, ease: 'easeOut' }}
       className={`fixed left-0 right-0 top-0 z-50 border-b transition-colors duration-300 ${
         solid
-          ? 'border-[var(--border)] bg-[var(--bg)]/90 backdrop-blur-md'
+          ? 'border-[var(--border)] bg-[var(--bg-glass)] backdrop-blur-md'
           : 'border-transparent bg-transparent'
       }`}
     >
@@ -67,7 +67,8 @@ export default function Navbar({ niche }: Props) {
         className="mx-auto grid w-full max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center px-6 py-3"
       >
         {/* Links (desktop largo) */}
-        <ul className="hidden list-none items-center gap-8 justify-self-start xl:flex">
+        <div className="justify-self-start">
+        <ul className="hidden list-none items-center gap-8 xl:flex">
           {niche &&
             NAV_LINKS.map((link) => {
               const isActive = activeSection === link.href.replace('#', '')
@@ -92,6 +93,7 @@ export default function Navbar({ niche }: Props) {
               )
             })}
         </ul>
+        </div>
 
         {/* Logo */}
         <Link
@@ -158,7 +160,7 @@ export default function Navbar({ niche }: Props) {
       {niche && menuOpen && (
         <div
           id="mobile-navigation"
-          className="absolute left-4 right-4 top-full rounded-xl border border-[var(--border)] bg-[var(--bg)]/95 p-4 shadow-xl backdrop-blur-xl xl:hidden"
+          className="absolute left-4 right-4 top-full rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-4 shadow-xl xl:hidden"
         >
           <ul className="list-none">
             {NAV_LINKS.map((link) => {

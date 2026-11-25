@@ -33,7 +33,16 @@ export default function Contact() {
                 className="flex h-full min-h-[140px] flex-col items-center justify-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] px-5 py-6 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_12px_32px_var(--accent-glow)]"
               >
                 <span className="flex h-10 w-10 items-center justify-center text-[var(--accent)]">
-                  <ContactIcon name={link.icon} />
+                  {link.image ? (
+                    <img
+                      src={link.image}
+                      alt=""
+                      loading="lazy"
+                      className="h-10 w-10 object-contain"
+                    />
+                  ) : (
+                    <ContactIcon name={link.icon} />
+                  )}
                 </span>
                 <span className="text-center">
                   <span className="block font-syne text-sm font-semibold text-[var(--fg)]">

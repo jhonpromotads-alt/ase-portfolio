@@ -3,10 +3,9 @@ import Hero from '../components/sections/Hero'
 import Work from '../components/sections/Work'
 import Services from '../components/sections/Services'
 import Team from '../components/sections/Team'
-import Process from '../components/sections/Process'
 import Testimonials from '../components/sections/Testimonials'
-import Faq from '../components/sections/Faq'
 import Contact from '../components/sections/Contact'
+import Faq from '../components/sections/Faq'
 import { NICHES } from '../data/niches.config'
 import { usePageMeta } from '../hooks/usePageMeta'
 import type { NicheSlug } from '../types/niche'
@@ -26,10 +25,9 @@ export default function NichePage({ slug }: Props) {
       <Work niche={niche} />
       <Services niche={niche} />
       <Team niche={niche} />
-      <Process />
       <Testimonials niche={niche} />
-      <Faq />
       <Contact />
+      <Faq />
     </PageShell>
   )
 }

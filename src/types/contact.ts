@@ -7,4 +7,6 @@ export interface ContactLink {
   handle: string
   href: string
   icon: ContactIconName
+  // Se existir, a imagem substitui o ícone (ex.: logo oficial no Cloudinary)
+  image?: string
 }

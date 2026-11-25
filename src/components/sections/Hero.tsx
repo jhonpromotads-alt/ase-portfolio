@@ -31,7 +31,7 @@ export default function Hero({ niche }: Props) {
       )}
 
       <img
-        src={SITE.logo}
+        src={SITE.heroLogo}
         alt=""
         aria-hidden="true"
         decoding="async"

@@ -35,8 +35,24 @@ npm run build
 
 Para trocar a logo, edite `SITE.logo` em `site.config.ts` e o favicon/`og:image` no `index.html` (marcados com `PLACEHOLDER`).
 
+## Esteira e velocidade dos vídeos
+
+`src/data/work.config.ts`: `layout` ('marquee' ou 'grid'), velocidade em px/s e direção de cada esteira (long-form e short-form).
+
+## YouTube API (foto e inscritos dos canais)
+
+Foto, nome e inscritos dos canais da seção Clients vêm da YouTube Data API v3 por uma função serverless (`api/channel.ts`).
+A chave fica só no servidor.
+
+1. No Google Cloud, crie uma chave **exclusiva deste site** com a YouTube Data API v3 ativada e restrinja a chave a essa API.
+2. Na Vercel: Settings > Environment Variables > `YOUTUBE_API_KEY` (Production e Preview). Faça um novo deploy.
+3. Local: copie `.env.example` para `.env.local` e cole a chave. O `npm run dev` já serve `/api/channel`.
+4. Em `src/data/clients.config.ts`, o campo `handle` de cada canal é o que a API consulta.
+
+Sem chave ou com a API fora do ar, o site usa os valores manuais da config. Nunca commite a chave: este repositório é público.
+
 ## Deploy na Vercel
 
 1. Importe o repositório na Vercel (pasta raiz com o `package.json`).
 2. O `vercel.json` define `npm run build`, a saída `dist` e o rewrite que faz as rotas funcionarem ao recarregar a página.
-3. Não há variáveis de ambiente necessárias.
+3. Variável de ambiente: `YOUTUBE_API_KEY` (veja a seção da YouTube API). Sem ela o site funciona com os valores manuais.

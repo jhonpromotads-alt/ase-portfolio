@@ -7,6 +7,8 @@ export const SITE = {
   // PLACEHOLDER: logo provisória, trocar quando a logo da agência estiver pronta
   logo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
   logoAlt: 'All-Star Editors logo',
+  // PLACEHOLDER: logo SEM fundo usada no Hero. Colar aqui o link do Cloudinary da logo transparente.
+  heroLogo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
   // Mostra o seletor Talking-Head / Gaming na navbar. Deixe false para isolar cada nicho.
   showNicheSwitch: true,
 } as const

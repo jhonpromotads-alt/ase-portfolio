@@ -15,6 +15,8 @@ export const CONTACT_LINKS: ContactLink[] = [
     handle: 'tnox.videoeditor@gmail.com',
     href: 'https://mail.google.com/mail/u/0/?to=tnox.videoeditor@gmail.com&fs=1&tf=cm',
     icon: 'email',
+    image:
+      'https://res.cloudinary.com/dylsjobzi/image/upload/v1792681695/13948544-logotipo-do-gmail-em-fundo-branco-transparente-gratis-vetor_wyprps.png',
   },
   {
     id: 'x',

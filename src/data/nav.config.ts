@@ -5,7 +5,7 @@ export const NAV_LINKS: NavLink[] = [
   { label: 'Work', href: '#work' },
   { label: 'Services', href: '#services' },
   { label: 'Team', href: '#team' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Contact', href: '#contact' },
 ]
 
 export const NAV_CTA: NavLink = { label: 'Get in touch', href: '#contact' }
