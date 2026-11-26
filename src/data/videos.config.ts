@@ -24,10 +24,24 @@ const TALKING_HEAD: Video[] = [
     year: 2026,
   },
   {
+    id: 'L9BKZBrG09g',
+    title: 'Blaze 5 Review - by Jailson',
+    format: 'long-form',
+    tags: ['TECH', 'HARDWARE', 'EDUCATIONAL'],
+    year: 2026,
+  },
+  {
     id: 'EZ44VDlid64',
     title: 'Key Trading Trait - by TNox',
     format: 'long-form',
     tags: ['TRADING', 'DOCUMENTARY', 'EDUCATIONAL'],
+    year: 2026,
+  },
+  {
+    id: 'LbMiwxmEHLo',
+    title: 'Hardware Black Friday - by Jailson',
+    format: 'long-form',
+    tags: ['TECH', 'HARDWARE',],
     year: 2026,
   },
   {
@@ -63,6 +77,13 @@ const TALKING_HEAD: Video[] = [
     year: 2026,
   },
   {
+    id: 'cUds9wm2vfw',
+    title: 'Jesus Christ - by Jailson',
+    format: 'short-form',
+    tags: ['RELIGION', 'MOTION DESIGN',],
+    year: 2026,
+  },
+  {
     id: 'S6hZ9ewBtoI',
     title: 'It Was Kill or Be Killed - by TNox',
     format: 'short-form',
@@ -76,13 +97,6 @@ const TALKING_HEAD: Video[] = [
     tags: ['NEWS'],
     year: 2026,
   },
-  {
-    id: 'eeN6X9f1r0g',
-    title: 'She is a 10, but...',
-    format: 'short-form',
-    tags: ['VOX POP', 'INTERVIEW'],
-    year: 2026,
-  },
 ]
 
 // ── GAMING ────────────────────────────────────────────────────
@@ -93,7 +107,7 @@ const GAMING: Video[] = [
   { id: 'K1N5B7pcmQw', 
     title: 'Blox Fruits Intro - by Kittkat', 
     format: 'long-form',
-    tags: ['ROBLOX', '2D animation'],
+    tags: ['ROBLOX', '2D ANIMATION'],
     year: 2026 },
   {
     id: 'wkxOuvWOpm4',

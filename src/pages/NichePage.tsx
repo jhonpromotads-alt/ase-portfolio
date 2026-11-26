@@ -1,7 +1,6 @@
 import PageShell from '../components/layout/PageShell'
 import Hero from '../components/sections/Hero'
 import Work from '../components/sections/Work'
-import Services from '../components/sections/Services'
 import Team from '../components/sections/Team'
 import Testimonials from '../components/sections/Testimonials'
 import Contact from '../components/sections/Contact'
@@ -23,7 +22,6 @@ export default function NichePage({ slug }: Props) {
     <PageShell niche={niche}>
       <Hero niche={niche} />
       <Work niche={niche} />
-      <Services niche={niche} />
       <Team niche={niche} />
       <Testimonials niche={niche} />
       <Contact />

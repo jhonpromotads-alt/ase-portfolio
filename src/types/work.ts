@@ -1,9 +1,13 @@
+import type { NicheSlug } from './niche'
+
 export type WorkLayout = 'marquee' | 'grid'
 export type MarqueeDirection = 'left' | 'right'
 
 export interface WorkConfig {
   // 'marquee' = esteira em movimento; 'grid' = grade estática
   layout: WorkLayout
+  // Liga/desliga o Short-form em cada nicho. false = some a fileira, as tags e o filtro de formato
+  showShortForm: Record<NicheSlug, boolean>
   marquee: {
     // Velocidade em pixels por segundo (maior = mais rápido)
     longFormSpeed: number

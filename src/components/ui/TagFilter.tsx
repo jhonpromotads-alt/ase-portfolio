@@ -11,6 +11,8 @@ interface Props {
   onChange: (tag: string) => void
   format: FormatFilter
   onFormatChange: (format: FormatFilter) => void
+  // false = esconde o botão FORMAT (quando só existe um formato)
+  showFormat: boolean
 }
 
 interface RadioOptionProps {
@@ -96,6 +98,7 @@ export default function TagFilter({
   onChange,
   format,
   onFormatChange,
+  showFormat,
 }: Props) {
   const [filterOpen, setFilterOpen] = useState(false)
   const [formatOpen, setFormatOpen] = useState(false)
@@ -173,67 +176,69 @@ export default function TagFilter({
       </div>
 
       {/* FORMAT */}
-      <div ref={formatRef} className="relative">
-        <button
-          type="button"
-          aria-expanded={formatOpen}
-          onClick={() => {
-            setFormatOpen((o) => !o)
-            setFilterOpen(false)
-          }}
-          className={`${TRIGGER_BASE} ${formatActive ? TRIGGER_ACTIVE : TRIGGER_IDLE}`}
-        >
-          <svg
-            width="12"
-            height="12"
-            viewBox="0 0 16 16"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            aria-hidden="true"
+      {showFormat && (
+        <div ref={formatRef} className="relative">
+          <button
+            type="button"
+            aria-expanded={formatOpen}
+            onClick={() => {
+              setFormatOpen((o) => !o)
+              setFilterOpen(false)
+            }}
+            className={`${TRIGGER_BASE} ${formatActive ? TRIGGER_ACTIVE : TRIGGER_IDLE}`}
           >
-            <rect x="1" y="3" width="14" height="10" rx="1.5" />
-            <line x1="5.5" y1="3" x2="5.5" y2="13" />
-          </svg>
-          {FORMAT_LABELS[format]}
-          <Chevron open={formatOpen} />
-        </button>
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              aria-hidden="true"
+            >
+              <rect x="1" y="3" width="14" height="10" rx="1.5" />
+              <line x1="5.5" y1="3" x2="5.5" y2="13" />
+            </svg>
+            {FORMAT_LABELS[format]}
+            <Chevron open={formatOpen} />
+          </button>
 
-        {formatOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -4 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.15 }}
-            className={`${PANEL} min-w-[200px]`}
-          >
-            <RadioOption
-              label="All formats"
-              checked={format === 'all'}
-              onClick={() => {
-                onFormatChange('all')
-                setFormatOpen(false)
-              }}
-            />
-            <div className="mx-2 my-1.5 h-px bg-[var(--border)]" />
-            <RadioOption
-              label="LONG-FORM · 16:9"
-              checked={format === 'long-form'}
-              onClick={() => {
-                onFormatChange('long-form')
-                setFormatOpen(false)
-              }}
-            />
-            <RadioOption
-              label="SHORT-FORM · 9:16"
-              checked={format === 'short-form'}
-              onClick={() => {
-                onFormatChange('short-form')
-                setFormatOpen(false)
-              }}
-            />
-          </motion.div>
-        )}
-      </div>
+          {formatOpen && (
+            <motion.div
+              initial={{ opacity: 0, y: -4 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.15 }}
+              className={`${PANEL} min-w-[200px]`}
+            >
+              <RadioOption
+                label="All formats"
+                checked={format === 'all'}
+                onClick={() => {
+                  onFormatChange('all')
+                  setFormatOpen(false)
+                }}
+              />
+              <div className="mx-2 my-1.5 h-px bg-[var(--border)]" />
+              <RadioOption
+                label="Long-form · 16:9"
+                checked={format === 'long-form'}
+                onClick={() => {
+                  onFormatChange('long-form')
+                  setFormatOpen(false)
+                }}
+              />
+              <RadioOption
+                label="Short-form · 9:16"
+                checked={format === 'short-form'}
+                onClick={() => {
+                  onFormatChange('short-form')
+                  setFormatOpen(false)
+                }}
+              />
+            </motion.div>
+          )}
+        </div>
+      )}
 
       {/* Limpar: aparece se houver qualquer filtro ativo */}
       {(filterActive || formatActive) && (

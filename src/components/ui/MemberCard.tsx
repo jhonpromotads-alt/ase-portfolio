@@ -49,7 +49,11 @@ export default function MemberCard({ member, focusable = true }: Props) {
         </ul>
 
         {social.length > 0 && (
-          <ul className="mt-auto flex list-none flex-wrap justify-center gap-5">
+          <ul
+            className={`mt-auto flex list-none flex-wrap justify-center ${
+              social.length > 3 ? 'gap-3' : 'gap-5'
+            }`}
+          >
             {social.map((link) => (
               <li key={link.id}>
                 <a

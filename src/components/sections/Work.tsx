@@ -91,7 +91,14 @@ function VideoGroup({
 }
 
 export default function Work({ niche }: Props) {
-  const videos = VIDEOS[niche.slug]
+  // Short-form escondido? Sai da lista inteira (fileira, tags, contagens e filtro de formato)
+  const showShortForm = WORK_CONFIG.showShortForm[niche.slug]
+  const videos = useMemo(
+    () => VIDEOS[niche.slug].filter((v) => showShortForm || v.format !== 'short-form'),
+    [niche.slug, showShortForm],
+  )
+  // Com um formato só, o filtro de formato não faz sentido
+  const hasBothFormats = useMemo(() => new Set(videos.map((v) => v.format)).size > 1, [videos])
   const [activeTag, setActiveTag] = useState('all')
   const [activeFormat, setActiveFormat] = useState<FormatFilter>('all')
   const [selected, setSelected] = useState<Video | null>(null)
@@ -138,7 +145,7 @@ export default function Work({ niche }: Props) {
         <SectionHeader
           label="Selected work"
           title={`${niche.label} edits that perform`}
-          description="A look at what we cut for creators. Filter by tag or format, press play to watch."
+          description={`A look at what we cut for creators. Filter by tag${hasBothFormats ? ' or format' : ''}, press play to watch.`}
         />
 
         {videos.length > 0 && (
@@ -150,6 +157,7 @@ export default function Work({ niche }: Props) {
             onChange={setActiveTag}
             format={activeFormat}
             onFormatChange={setActiveFormat}
+            showFormat={hasBothFormats}
           />
         )}
 
