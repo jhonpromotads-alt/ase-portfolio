@@ -74,7 +74,7 @@ export const TEAM: TeamMember[] = [
     name: 'Santana',
     niche: 'talking-head',
     roles: ['Video Editor', 'Thumbmaker'],
-    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795699488/21d30f06-7b93-4204-90aa-347832b80987.png',
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795731807/eb160120-4e2b-4a65-8937-4080767d1dad.png',
     photoAlt: 'Santana',
     // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
     // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
