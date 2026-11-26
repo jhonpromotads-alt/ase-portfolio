@@ -216,7 +216,7 @@ export default function TagFilter({
             />
             <div className="mx-2 my-1.5 h-px bg-[var(--border)]" />
             <RadioOption
-              label="Long-form · 16:9"
+              label="LONG-FORM · 16:9"
               checked={format === 'long-form'}
               onClick={() => {
                 onFormatChange('long-form')
@@ -224,7 +224,7 @@ export default function TagFilter({
               }}
             />
             <RadioOption
-              label="Short-form · 9:16"
+              label="SHORT-FORM · 9:16"
               checked={format === 'short-form'}
               onClick={() => {
                 onFormatChange('short-form')

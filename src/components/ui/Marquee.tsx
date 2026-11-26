@@ -17,8 +17,6 @@ interface Props<T> {
   minItemsPerHalf?: number
   // Abaixo disso a esteira não anda: mostra a fileira parada
   minItemsToScroll?: number
-  // Fileira parada centralizada (ex.: equipe) em vez de alinhada à esquerda (ex.: vídeos)
-  centerStatic?: boolean
 }
 
 // Esteira genérica: duas metades iguais e a faixa anda -50%, fechando o ciclo sem emenda.
@@ -33,7 +31,6 @@ export default function Marquee<T>({
   pauseOnHover,
   minItemsPerHalf = 8,
   minItemsToScroll = 4,
-  centerStatic = false,
 }: Props<T>) {
   const trackRef = useRef<HTMLUListElement>(null)
   const [duration, setDuration] = useState(0)
@@ -60,9 +57,7 @@ export default function Marquee<T>({
   if (items.length < minItemsToScroll) {
     return (
       <ul
-        className={`mx-auto flex max-w-[1200px] list-none gap-5 px-6 py-8 ${
-          centerStatic ? 'flex-wrap justify-center' : 'overflow-x-auto'
-        }`}
+        className="mx-auto flex max-w-[1200px] list-none gap-5 overflow-x-auto px-6 py-8"
       >
         {items.map((item) => (
           <li key={getKey(item)} className="flex-shrink-0" style={{ width: itemWidth }}>

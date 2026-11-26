@@ -13,7 +13,9 @@ interface Props {
 export default function Team({ niche }: Props) {
   // Cada página mostra só a equipe do próprio nicho
   const members = TEAM.filter((member) => member.niche === niche.slug)
-  const { layout, marquee } = TEAM_CONFIG
+  const { layout, marquee, minMembersToScroll } = TEAM_CONFIG
+  // Poucos membros: esteira repetiria os mesmos cards, então vira fileira parada
+  const scrolls = layout === 'marquee' && members.length >= minMembersToScroll
 
   return (
     <section id="team" className="scroll-mt-20 border-t border-[var(--border)]">
@@ -26,7 +28,7 @@ export default function Team({ niche }: Props) {
       >
         <SectionHeader
           label="The crew"
-          title={`Meet the ${niche.label} crew`}
+          title={`Meet our team`}
           description="Editors, motion designers and thumbnail artists who live and breathe this format."
         />
       </motion.div>
@@ -38,7 +40,7 @@ export default function Team({ niche }: Props) {
         transition={{ duration: 0.7, ease: 'easeOut' }}
         className="pb-24 sm:pb-32"
       >
-        {layout === 'marquee' ? (
+        {scrolls ? (
           <Marquee
             items={members}
             getKey={(member) => member.id}
@@ -47,10 +49,21 @@ export default function Team({ niche }: Props) {
             direction={marquee.direction}
             pauseOnHover={marquee.pauseOnHover}
             minItemsPerHalf={10}
-            minItemsToScroll={3}
-            centerStatic
+            minItemsToScroll={1}
             renderItem={(member, focusable) => <MemberCard member={member} focusable={focusable} />}
           />
+        ) : layout === 'marquee' ? (
+          // Fileira parada e centralizada: 1 coluna no celular, 2 no tablet, 4 no desktop (cabe em uma linha)
+          <ul className="mx-auto flex max-w-[1200px] list-none flex-wrap justify-center gap-5 px-6 py-8">
+            {members.map((member) => (
+              <li
+                key={member.id}
+                className="w-full sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-3.75rem)/4)]"
+              >
+                <MemberCard member={member} />
+              </li>
+            ))}
+          </ul>
         ) : (
           <motion.ul
             variants={stagger}

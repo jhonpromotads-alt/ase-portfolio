@@ -18,6 +18,9 @@ export interface TeamMember {
 export interface TeamConfig {
   // 'marquee' = uma fileira em esteira; 'grid' = grade estática
   layout: 'marquee' | 'grid'
+  // Só anda em esteira se a equipe do nicho tiver pelo menos esse número de membros.
+  // Abaixo disso, mostra uma fileira parada (evita repetir os mesmos rostos)
+  minMembersToScroll: number
   marquee: {
     // Velocidade em pixels por segundo (maior = mais rápido)
     speed: number

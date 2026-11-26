@@ -11,48 +11,69 @@ import type { Video } from '../types/video'
 // ── TALKING-HEAD ──────────────────────────────────────────────
 const TALKING_HEAD: Video[] = [
   // LONG-FORM
-  { id: 'uvPNqRX7Ljs', title: 'NY VLOG', format: 'long-form', tags: ['VLOG', 'TALKING-HEAD'], year: 2026 },
+  { id: 'uvPNqRX7Ljs', 
+    title: 'NY VLOG - by TNox', 
+    format: 'long-form', 
+    tags: ['VLOG',], 
+    year: 2026,
+  },
+  { id: 'lPRwabnO8SQ', 
+    title: 'Sales Tips - by Augusto', 
+    format: 'long-form', 
+    tags: ['EDUCATIONAL', 'MOTION DESIGN'], 
+    year: 2026,
+  },
   {
     id: 'EZ44VDlid64',
-    title: 'Key Trading Trait - Tori Trades',
+    title: 'Key Trading Trait - by TNox',
     format: 'long-form',
-    tags: ['TALKING-HEAD', 'DOCUMENTARY', 'TRADING', 'EDUCATIONAL'],
+    tags: ['TRADING', 'DOCUMENTARY', 'EDUCATIONAL'],
     year: 2026,
   },
   {
     id: 'niBBafTbBWw',
-    title: 'Russel Brunson - Path of Sucess',
+    title: 'Path of Sucess - by TNox',
     format: 'long-form',
-    tags: ['TALKING-HEAD', 'MOTION DESIGN'],
+    tags: ['EDUCATIONAL', 'MOTION DESIGN'],
     year: 2026,
   },
   {
     id: '-zacGmGfGqs',
-    title: 'Ethan Shaw – Content Creator Tips',
+    title: 'Content Creator Tips – by TNox',
     format: 'long-form',
-    tags: ['TALKING-HEAD', 'MOTION DESIGN'],
+    tags: ['EDUCATIONAL', 'MOTION DESIGN'],
     year: 2026,
   },
+
+
+
   // SHORT-FORM
   {
     id: 'hOGA3fbQE1k',
-    title: 'The Trading Reality',
+    title: 'The Trading Reality - by TNox',
     format: 'short-form',
-    tags: ['TALKING-HEAD', 'TRADING', 'MOTION DESIGN', 'EDUCATIONAL'],
+    tags: ['TRADING', 'MOTION DESIGN', 'EDUCATIONAL'],
+    year: 2026,
+  },
+  {
+    id: 'yutvFwJXhy0',
+    title: 'Viral Reels Style - by Augusto',
+    format: 'short-form',
+    tags: ['PODCAST'],
     year: 2026,
   },
   {
     id: 'S6hZ9ewBtoI',
-    title: 'It Was Kill or Be Killed',
+    title: 'It Was Kill or Be Killed - by TNox',
     format: 'short-form',
-    tags: ['TALKING-HEAD', 'PODCAST'],
+    tags: ['PODCAST'],
     year: 2026,
   },
   {
     id: 'b6m1R94PxQk',
-    title: 'Project Vend - AI CEO',
+    title: 'Project Vend - AI CEO - by TNox',
     format: 'short-form',
-    tags: ['TALKING-HEAD', 'NEWS'],
+    tags: ['NEWS'],
     year: 2026,
   },
   {
@@ -69,28 +90,63 @@ const TALKING_HEAD: Video[] = [
 // Trocar cada bloco por um vídeo de gaming de verdade (id, title e tags).
 const GAMING: Video[] = [
   // LONG-FORM
-  { id: 'uvPNqRX7Ljs', title: 'NY VLOG', format: 'long-form', tags: ['ROBLOX'], year: 2026 },
-  {
-    id: 'EZ44VDlid64',
-    title: 'Key Trading Trait - Tori Trades',
+  { id: 'K1N5B7pcmQw', 
+    title: 'Blox Fruits Intro - by Kittkat', 
     format: 'long-form',
-    tags: ['GTA 6'],
-    year: 2026,
-  },
+    tags: ['ROBLOX', '2D animation'],
+    year: 2026 },
   {
-    id: 'niBBafTbBWw',
-    title: 'Russel Brunson - Path of Sucess',
+    id: 'wkxOuvWOpm4',
+    title: 'Troll My Friends in Minecraft - by Cruzeiro',
     format: 'long-form',
     tags: ['MINECRAFT', 'MOTION DESIGN'],
     year: 2026,
   },
   {
-    id: '-zacGmGfGqs',
-    title: 'Ethan Shaw – Content Creator Tips',
+    id: 'pPO9OZ0ClII',
+    title: 'Roblox The Hollow - by Doug',
     format: 'long-form',
-    tags: ['ROBLOX', 'MOTION DESIGN'],
+    tags: ['ROBLOX'],
     year: 2026,
   },
+  {
+    id: 'GWRDLpEkuNE',
+    title: 'Minecraft, but I teleport EVERY MINUTE – by Augusto',
+    format: 'long-form',
+    tags: ['MINECRAFT', 'MOTION DESIGN'],
+    year: 2026,
+  },
+  {
+    id: 'UlpodGR1Fm4',
+    title: 'CHEATING in Minecraft HIDE AND SEEK! – by Cruzeiro',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+  {
+    id: 'nIY3ofrzqEg',
+    title: 'Skyblock with the Huzz – by Doug',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+  {
+    id: 'ZdteBqVjiMk',
+    title: 'Minecraft, but Every Blocks = Guns – by Cruzeiro',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+  {
+    id: 'fXM4U82zH3Q',
+    title: 'Rivals in Minecraft... – by Doug',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+
+
+
   // SHORT-FORM
   {
     id: 'hOGA3fbQE1k',

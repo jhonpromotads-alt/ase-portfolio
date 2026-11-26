@@ -1,15 +1,13 @@
-import { SITE } from './site.config'
 import type { TeamConfig, TeamMember } from '../types/team'
 
 // PLACEHOLDER: nomes fictícios e foto provisória (logo). Trocar pelos reais se a equipe aprovar.
 // Distribuição de funções: 4 Editor + Motion, 2 Editor + Thumb, 3 Editor + Motion + Thumb (9 no total).
 // Distribuição por nicho: Talking-Head 5, Gaming 4.
-const PHOTO = SITE.logo
-const PHOTO_ALT = 'Placeholder portrait'
 
 // Controle do Team: layout e velocidade da esteira.
 export const TEAM_CONFIG: TeamConfig = {
   layout: 'marquee', // troque para 'grid' para voltar à grade estática
+  minMembersToScroll: 5, // equipe com menos membros que isso fica parada (ex.: Gaming com 4). Use 4 para esteira no Gaming também
   marquee: {
     speed: 35, // px/s. Ex.: 20 = bem lento, 35 = suave, 70 = rápido
     direction: 'left',
@@ -21,74 +19,82 @@ export const TEAM_CONFIG: TeamConfig = {
 export const TEAM: TeamMember[] = [
   {
     id: 'th-1',
-    name: 'Alex Rivera',
+    name: 'TNox',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
+    photoAlt: 'TNox',
   },
   {
     id: 'th-2',
-    name: 'Jordan Blake',
+    name: 'Jailson',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795699531/519d29c4-1ec4-4f52-b297-54d236830b17.png',
+    photoAlt: 'Jailson',
   },
   {
     id: 'th-3',
-    name: 'Sam Okafor',
+    name: 'Augusto',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer', 'Thumbmaker'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795699483/33414c88-f4f4-486d-80f4-07b24e1b53fd.png',
+    photoAlt: 'Augusto',
   },
   {
     id: 'th-4',
-    name: 'Chris Navarro',
+    name: 'Santana',
     niche: 'talking-head',
     roles: ['Video Editor', 'Thumbmaker'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795699488/21d30f06-7b93-4204-90aa-347832b80987.png',
+    photoAlt: 'Santana',
   },
   {
     id: 'th-5',
-    name: 'Morgan Reyes',
+    name: 'Eric',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer', 'Thumbmaker'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
+    photoAlt: 'Eric',
   },
   {
     id: 'gm-1',
-    name: 'Riley Chen',
+    name: 'Cruzeiro',
     niche: 'gaming',
     roles: ['Video Editor', 'Motion Designer'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795698179/f1930a63-d2bf-4138-8e9f-cb60f29d3bd2.png',
+    photoAlt: 'Cruzeiro',
   },
   {
     id: 'gm-2',
-    name: 'Taylor Brooks',
+    name: 'Kittkat',
     niche: 'gaming',
     roles: ['Video Editor', 'Motion Designer'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795698212/c626a3ec-1bd9-4f7b-9484-f2488be68c0f.png',
+    photoAlt: 'Kittkat',
   },
   {
     id: 'gm-3',
-    name: 'Devon Park',
+    name: 'RJ Metzke',
     niche: 'gaming',
     roles: ['Video Editor', 'Thumbmaker'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795698250/6760a514-1175-4fd4-b7eb-8c47b5db087e.png',
+    photoAlt: 'RJ Metzke',
   },
   {
     id: 'gm-4',
-    name: 'Casey Moreno',
+    name: 'Doug',
     niche: 'gaming',
     roles: ['Video Editor', 'Motion Designer', 'Thumbmaker'],
-    photo: PHOTO,
-    photoAlt: PHOTO_ALT,
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795698196/50c24b56-0574-4380-9d36-1d0092cdc3af.png',
+    photoAlt: 'Doug',
+  },
+  {
+    id: 'gm-5',
+    name: 'Augusto',
+    niche: 'gaming',
+    roles: ['Video Editor', 'Motion Designer', 'Thumbmaker'],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795699483/33414c88-f4f4-486d-80f4-07b24e1b53fd.png',
+    photoAlt: 'Augusto',
   },
 ]

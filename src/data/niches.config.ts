@@ -13,7 +13,7 @@ export const NICHES: Record<NicheSlug, NicheConfig> = {
     },
     hub: {
       blurb:
-        'Vlogs, educational videos, podcasts and interviews, edited for pacing, clarity and retention.',
+        'Vlogs, Educational Videos, Podcasts and VSLs, edited for Pacing, Clarity and Retention.',
       tags: ['Vlogs', 'Educational', 'Podcasts', 'Interviews'],
     },
     hero: {
@@ -44,9 +44,9 @@ export const NICHES: Record<NicheSlug, NicheConfig> = {
     hero: {
       badge: 'Booking new projects',
       lineOne: 'Edits that make',
-      prefix: 'Gamers',
+      prefix: 'People',
       words: ['hit play.', 'share it.', 'binge it.', 'come back.'],
-      lines: ['Hype • Timing • Impact.', 'Built to turn every clutch into a clip.'],
+      lines: ['Hype • Timing • Impact.', 'Built to turn every video into a Fun Clip.'],
       primaryCta: "Let's work together",
       secondaryCta: 'See our work',
     },

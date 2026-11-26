@@ -32,7 +32,7 @@ export default function MemberCard({ member, focusable = true }: Props) {
         </div>
       </div>
 
-      <div className="flex flex-1 flex-col p-5">
+      <div className="flex flex-1 flex-col p-5 text-center">
         <h3 className="mb-3 font-bebas text-3xl uppercase leading-none tracking-wide text-[var(--fg)]">
           {member.name}
         </h3>
@@ -49,7 +49,7 @@ export default function MemberCard({ member, focusable = true }: Props) {
         </ul>
 
         {social.length > 0 && (
-          <ul className="mt-auto flex list-none flex-wrap gap-2">
+          <ul className="mt-auto flex list-none flex-wrap justify-center gap-5">
             {social.map((link) => (
               <li key={link.id}>
                 <a
