@@ -35,7 +35,7 @@ export default function Hero({ niche }: Props) {
         alt=""
         aria-hidden="true"
         decoding="async"
-        className="pointer-events-none absolute right-0 top-1/2 z-0 h-[clamp(14rem,32vw,26rem)] w-auto -translate-y-1/2 rotate-[8deg] object-contain opacity-[0.12]"
+        className="pointer-events-none absolute right-0 top-1/2 z-0 h-[clamp(14rem,32vw,26rem)] w-auto -translate-y-1/2 rotate-[8deg] object-contain opacity-[0.22]"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-6xl px-6">

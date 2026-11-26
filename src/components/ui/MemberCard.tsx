@@ -1,10 +1,11 @@
 import SocialIcon from './SocialIcon'
-import { NICHES } from '../../data/niches.config'
 import { SOCIAL_LINKS } from '../../data/social.config'
 import type { MemberRole, TeamMember } from '../../types/team'
 
 interface Props {
   member: TeamMember
+  // false nas cópias repetidas da esteira: os links saem da ordem de tabulação
+  focusable?: boolean
 }
 
 // Cor de cada função (tokens em globals.css, com versão day e night)
@@ -14,7 +15,7 @@ const ROLE_STYLES: Record<MemberRole, string> = {
   Thumbmaker: 'bg-[var(--role-thumb-subtle)] text-[var(--role-thumb)]',
 }
 
-export default function MemberCard({ member }: Props) {
+export default function MemberCard({ member, focusable = true }: Props) {
   const social = member.social ?? SOCIAL_LINKS
 
   return (
@@ -32,9 +33,6 @@ export default function MemberCard({ member }: Props) {
       </div>
 
       <div className="flex flex-1 flex-col p-5">
-        <p className="mb-2 font-syne text-[0.65rem] font-bold uppercase tracking-[0.2em] text-[var(--fg-dim)]">
-          {NICHES[member.niche].label} crew
-        </p>
         <h3 className="mb-3 font-bebas text-3xl uppercase leading-none tracking-wide text-[var(--fg)]">
           {member.name}
         </h3>
@@ -60,6 +58,7 @@ export default function MemberCard({ member }: Props) {
                   rel="noopener noreferrer"
                   aria-label={`${member.name} on ${link.label}`}
                   title={link.label}
+                  tabIndex={focusable ? undefined : -1}
                   className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border)] text-[var(--fg-muted)] transition-colors duration-200 hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
                   <SocialIcon name={link.icon} />

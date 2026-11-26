@@ -1,9 +1,8 @@
+import type { CSSProperties } from 'react'
 import { motion } from 'framer-motion'
-import ChannelCard from '../ui/ChannelCard'
+import ClientCard from '../ui/ClientCard'
 import SectionHeader from '../ui/SectionHeader'
-import TestimonialAuthor from '../ui/TestimonialAuthor'
-import { CLIENT_CHANNELS } from '../../data/clients.config'
-import { TESTIMONIALS } from '../../data/testimonials.config'
+import { CLIENT_CHANNELS, CLIENTS_CONFIG } from '../../data/clients.config'
 import { fadeUp, stagger } from '../../lib/motion'
 import type { NicheConfig } from '../../types/niche'
 
@@ -12,7 +11,8 @@ interface Props {
 }
 
 export default function Testimonials({ niche }: Props) {
-  const testimonials = TESTIMONIALS[niche.slug]
+  const channels = CLIENT_CHANNELS[niche.slug]
+  const { stairStep } = CLIENTS_CONFIG
 
   return (
     <section id="testimonials" className="scroll-mt-20 border-t border-[var(--border)]">
@@ -30,31 +30,23 @@ export default function Testimonials({ niche }: Props) {
           description="Channels and brands that hand us their footage and get back videos worth watching."
         />
 
-        {/* Canais de clientes (dados em clients.config.ts) */}
-        <ul className="mb-14 grid list-none grid-cols-1 gap-4 sm:grid-cols-3">
-          {CLIENT_CHANNELS.map((channel) => (
-            <motion.li key={channel.id} variants={fadeUp}>
-              <ChannelCard channel={channel} />
-            </motion.li>
-          ))}
-        </ul>
-
-        {/* Depoimentos (dados em testimonials.config.ts) */}
-        <ul className="grid list-none grid-cols-1 gap-6 md:grid-cols-3">
-          {testimonials.map((item) => (
-            <motion.li key={item.id} variants={fadeUp}>
-              <figure className="flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent)] hover:shadow-[0_12px_32px_var(--accent-glow)]">
-                <span
-                  aria-hidden="true"
-                  className="mb-4 block font-bebas text-6xl leading-none text-[var(--accent)]"
-                >
-                  “
-                </span>
-                <blockquote className="mb-8 flex-1 font-dm text-base leading-relaxed text-[var(--fg)]">
-                  {item.quote}
-                </blockquote>
-                <TestimonialAuthor item={item} />
-              </figure>
+        {/* Canais + depoimentos (dados em clients.config.ts).
+            flex-wrap + justify-center: qualquer quantidade fica centralizada, sem coluna vazia.
+            Cada coluna desce um degrau em relação à anterior (escada) a partir do tablet. */}
+        <ul className="flex list-none flex-wrap items-start justify-center gap-x-8 gap-y-16">
+          {channels.map((channel, i) => (
+            <motion.li
+              key={channel.id}
+              variants={fadeUp}
+              style={
+                {
+                  '--stair-md': `${(i % 2) * stairStep}px`,
+                  '--stair-lg': `${(i % 3) * stairStep}px`,
+                } as CSSProperties
+              }
+              className="w-full md:mt-[var(--stair-md)] md:w-[calc((100%-2rem)/2)] lg:mt-[var(--stair-lg)] lg:w-[calc((100%-4rem)/3)]"
+            >
+              <ClientCard channel={channel} />
             </motion.li>
           ))}
         </ul>

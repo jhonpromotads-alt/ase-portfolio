@@ -1,11 +1,22 @@
 import { SITE } from './site.config'
-import type { TeamMember } from '../types/team'
+import type { TeamConfig, TeamMember } from '../types/team'
 
 // PLACEHOLDER: nomes fictícios e foto provisória (logo). Trocar pelos reais se a equipe aprovar.
 // Distribuição de funções: 4 Editor + Motion, 2 Editor + Thumb, 3 Editor + Motion + Thumb (9 no total).
 // Distribuição por nicho: Talking-Head 5, Gaming 4.
 const PHOTO = SITE.logo
 const PHOTO_ALT = 'Placeholder portrait'
+
+// Controle do Team: layout e velocidade da esteira.
+export const TEAM_CONFIG: TeamConfig = {
+  layout: 'marquee', // troque para 'grid' para voltar à grade estática
+  marquee: {
+    speed: 35, // px/s. Ex.: 20 = bem lento, 35 = suave, 70 = rápido
+    direction: 'left',
+    cardWidth: 380, // px. Maior = cards maiores (e menos membros na tela)
+    pauseOnHover: true,
+  },
+}
 
 export const TEAM: TeamMember[] = [
   {

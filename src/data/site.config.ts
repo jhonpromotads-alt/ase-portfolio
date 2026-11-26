@@ -8,7 +8,7 @@ export const SITE = {
   logo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
   logoAlt: 'All-Star Editors logo',
   // PLACEHOLDER: logo SEM fundo usada no Hero. Colar aqui o link do Cloudinary da logo transparente.
-  heroLogo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
+  heroLogo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795261223/tnx_fzmwmh.png',
   // Mostra o seletor Talking-Head / Gaming na navbar. Deixe false para isolar cada nicho.
   showNicheSwitch: true,
 } as const

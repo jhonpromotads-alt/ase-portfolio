@@ -11,6 +11,9 @@ export interface WorkConfig {
     // Para onde a esteira anda
     longFormDirection: MarqueeDirection
     shortFormDirection: MarqueeDirection
+    // Largura dos cards em pixels (no celular é limitada a uma fração da tela)
+    longFormWidth: number
+    shortFormWidth: number
     // Pausa ao passar o mouse (e ao focar um card com o teclado)
     pauseOnHover: boolean
   }
