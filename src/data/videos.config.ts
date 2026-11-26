@@ -66,7 +66,7 @@ const TALKING_HEAD: Video[] = [
     id: 'hOGA3fbQE1k',
     title: 'The Trading Reality - by TNox',
     format: 'short-form',
-    tags: ['TRADING', 'MOTION DESIGN', 'EDUCATIONAL'],
+    tags: ['TRADING', 'EDUCATIONAL'],
     year: 2026,
   },
   {

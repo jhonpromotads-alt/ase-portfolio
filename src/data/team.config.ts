@@ -23,7 +23,7 @@ export const TEAM: TeamMember[] = [
     name: 'TNox',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer'],
-    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1792666808/7c92683f-a13f-4dcb-ac10-75e06ac3966e_lp9x8q.png',
     photoAlt: 'TNox',
     // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
     // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
@@ -88,17 +88,17 @@ export const TEAM: TeamMember[] = [
   },
   {
     id: 'th-5',
-    name: 'Eric',
+    name: 'Eric Alves',
     niche: 'talking-head',
     roles: ['Video Editor', 'Motion Designer', 'Thumbmaker'],
-    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795260994/tnx_xzmtjb.png',
-    photoAlt: 'Eric',
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795723914/eda4d620-8ace-4ac4-8f13-14bc2f21ce97.png',
+    photoAlt: 'Eric Alves',
     // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
     // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
     social: socials({
-      x: 'https://x.com/ujhoon_', // PLACEHOLDER
-      instagram: 'https://www.instagram.com/jaiilsoncastro', // PLACEHOLDER
-      ytjobs: 'https://ytjobs.co/talent/profile/655973?r=387', // PLACEHOLDER
+      x: 'https://x.com/ericgabriel27', // PLACEHOLDER
+      instagram: '', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
       portfolio: '',
       linktree: '',
     }),

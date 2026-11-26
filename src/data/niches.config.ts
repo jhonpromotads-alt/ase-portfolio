@@ -34,19 +34,19 @@ export const NICHES: Record<NicheSlug, NicheConfig> = {
     meta: {
       title: 'All-Star Editors | Gaming Video Editing Agency',
       description:
-        'Gaming video editing for YouTubers and streamers. Montages, highlights and long-form edits with the timing and impact that turn every clutch into a clip.',
+        'Gaming video editing for YouTubers and streamers. Montages, Highlights and Long-Form edits with the Timing and Impact that turn every clip into a Fun Video.',
     },
     hub: {
       blurb:
-        'Montages, highlights and long-form gaming edits, cut with the timing and impact your audience came for.',
-      tags: ['Roblox', 'Minecraft', 'GTA 6', 'Highlights'],
+        'Montages, Highlights and Long-Form Gaming Edits, cut with the Timing and Impact your audience came for.',
+      tags: ['Roblox', 'Minecraft', 'GTA 6',],
     },
     hero: {
       badge: 'Booking new projects',
       lineOne: 'Edits that make',
       prefix: 'People',
       words: ['hit play.', 'share it.', 'binge it.', 'come back.'],
-      lines: ['Hype • Timing • Impact.', 'Built to turn every video into a Fun Clip.'],
+      lines: ['Hype • Timing • Impact.', 'Built to turn every clip into a Fun Video.'],
       primaryCta: "Let's work together",
       secondaryCta: 'See our work',
     },
