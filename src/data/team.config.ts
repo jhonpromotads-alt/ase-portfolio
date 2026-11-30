@@ -88,18 +88,18 @@ export const TEAM: TeamMember[] = [
   },
   {
     id: 'th-5',
-    name: 'Eric Alves',
+    name: 'Kittkat',
     niche: 'talking-head',
     roles: ['Video Editor',],
-    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795723914/eda4d620-8ace-4ac4-8f13-14bc2f21ce97.png',
-    photoAlt: 'Eric Alves',
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795698212/c626a3ec-1bd9-4f7b-9484-f2488be68c0f.png',
+    photoAlt: 'Kittkat',
     // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
     // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
     social: socials({
-      x: 'https://x.com/ericgabriel27', // PLACEHOLDER
+      x: '', // PLACEHOLDER
       instagram: '', // PLACEHOLDER
       ytjobs: '', // PLACEHOLDER
-      portfolio: '',
+      portfolio: 'https://portkittkat.carrd.co/',
       linktree: '',
     }),
   },
@@ -185,6 +185,23 @@ export const TEAM: TeamMember[] = [
       instagram: 'https://www.instagram.com/oaugustoikeda', // PLACEHOLDER
       ytjobs: '', // PLACEHOLDER
       portfolio: 'https://editbyaugusto.carrd.co/',
+      linktree: '',
+    }),
+  },
+  {
+    id: 'gm-6',
+    name: 'Eric Alves',
+    niche: 'gaming',
+    roles: ['Video Editor',],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1795723914/eda4d620-8ace-4ac4-8f13-14bc2f21ce97.png',
+    photoAlt: 'Eric Alves',
+    // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
+    // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
+    social: socials({
+      x: 'https://x.com/ericgabriel27', // PLACEHOLDER
+      instagram: '', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
+      portfolio: '',
       linktree: '',
     }),
   },
