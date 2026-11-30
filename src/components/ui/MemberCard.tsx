@@ -33,15 +33,18 @@ export default function MemberCard({ member, focusable = true }: Props) {
       </div>
 
       <div className="flex flex-1 flex-col p-5 text-center">
-        <h3 className="mb-3 font-bebas text-3xl uppercase leading-none tracking-wide text-[var(--fg)]">
+        <h3 className="mb-3 font-bebas text-4xl uppercase leading-none tracking-wide text-[var(--fg)]">
           {member.name}
         </h3>
 
-        <ul className="mb-5 flex list-none flex-wrap gap-1.5">
+        <ul className="mb-5 flex list-none flex-wrap justify-center gap-1.5">
           {member.roles.map((role) => (
             <li
               key={role}
-              className={`rounded px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.06em] ${ROLE_STYLES[role]}`}
+              className={`rounded font-semibold uppercase ${ROLE_STYLES[role]} ${member.roles.length === 1
+                  ? 'px-2 py-1 text-[0.82rem] tracking-[0.12em]'
+                  : 'px-2 py-1 text-[0.80rem] tracking-[0.06em]'
+                }`}
             >
               {role}
             </li>
@@ -50,9 +53,8 @@ export default function MemberCard({ member, focusable = true }: Props) {
 
         {social.length > 0 && (
           <ul
-            className={`mt-auto flex list-none flex-wrap justify-center ${
-              social.length > 3 ? 'gap-3' : 'gap-5'
-            }`}
+            className={`mt-auto flex list-none flex-wrap justify-center ${social.length > 3 ? 'gap-3' : 'gap-5'
+              }`}
           >
             {social.map((link) => (
               <li key={link.id}>
@@ -63,7 +65,7 @@ export default function MemberCard({ member, focusable = true }: Props) {
                   aria-label={`${member.name} on ${link.label}`}
                   title={link.label}
                   tabIndex={focusable ? undefined : -1}
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border)] text-[var(--fg-muted)] transition-colors duration-200 hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                  className="inline-flex h-14 w-14 items-center justify-center rounded-full border border-[var(--border)] text-[var(--fg-muted)] transition-colors duration-200 hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
                   <SocialIcon name={link.icon} />
                 </a>

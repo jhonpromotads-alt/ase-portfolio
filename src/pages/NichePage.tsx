@@ -5,6 +5,7 @@ import Team from '../components/sections/Team'
 import Testimonials from '../components/sections/Testimonials'
 import Contact from '../components/sections/Contact'
 import { NICHES } from '../data/niches.config'
+import { SECTIONS } from '../data/sections.config'
 import { usePageMeta } from '../hooks/usePageMeta'
 import type { NicheSlug } from '../types/niche'
 
@@ -22,7 +23,7 @@ export default function NichePage({ slug }: Props) {
       <Hero niche={niche} />
       <Work niche={niche} />
       <Team niche={niche} />
-      <Testimonials niche={niche} />
+      {SECTIONS.clients && <Testimonials niche={niche} />}
       <Contact />
     </PageShell>
   )
