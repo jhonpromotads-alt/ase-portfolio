@@ -11,16 +11,18 @@ import type { Video } from '../types/video'
 // ── TALKING-HEAD ──────────────────────────────────────────────
 const TALKING_HEAD: Video[] = [
   // LONG-FORM
-  { id: 'uvPNqRX7Ljs', 
-    title: 'NY VLOG - by TNox', 
-    format: 'long-form', 
-    tags: ['VLOG',], 
+  {
+    id: 'uvPNqRX7Ljs',
+    title: 'NY VLOG - by TNox',
+    format: 'long-form',
+    tags: ['VLOG',],
     year: 2026,
   },
-  { id: 'lPRwabnO8SQ', 
-    title: 'Sales Tips - by Augusto', 
-    format: 'long-form', 
-    tags: ['EDUCATIONAL', 'MOTION DESIGN'], 
+  {
+    id: 'lPRwabnO8SQ',
+    title: 'Sales Tips - by Augusto',
+    format: 'long-form',
+    tags: ['EDUCATIONAL', 'MOTION DESIGN'],
     year: 2026,
   },
   {
@@ -56,6 +58,34 @@ const TALKING_HEAD: Video[] = [
     title: 'Content Creator Tips – by TNox',
     format: 'long-form',
     tags: ['EDUCATIONAL', 'MOTION DESIGN'],
+    year: 2026,
+  },
+  {
+    id: 'nJwZyTF3X-s',
+    title: 'Small PC vs Steam Machine – by França',
+    format: 'long-form',
+    tags: ['TECH', 'HARDWARE',],
+    year: 2026,
+  },
+  {
+    id: 'DrOXb1zk4Vg',
+    title: 'Xbox Series X vs Gaming PC – by França',
+    format: 'long-form',
+    tags: ['TECH', 'HARDWARE',],
+    year: 2026,
+  },
+  {
+    id: 'TnO9RnR82K8',
+    title: 'Boring Room to Dream Setup – by França',
+    format: 'long-form',
+    tags: ['VLOG', 'SETUP',],
+    year: 2026,
+  },
+  {
+    id: 'DiMrFZMvkPQ',
+    title: '$15,000 Gaming Room – by França',
+    format: 'long-form',
+    tags: ['VLOG', 'SETUP',],
     year: 2026,
   },
 
@@ -104,11 +134,13 @@ const TALKING_HEAD: Video[] = [
 // Trocar cada bloco por um vídeo de gaming de verdade (id, title e tags).
 const GAMING: Video[] = [
   // LONG-FORM
-  { id: 'K1N5B7pcmQw', 
-    title: 'Blox Fruits Intro - by Kittkat', 
+  {
+    id: 'K1N5B7pcmQw',
+    title: 'Blox Fruits Intro - by Kittkat',
     format: 'long-form',
     tags: ['ROBLOX', '2D ANIMATION'],
-    year: 2026 },
+    year: 2026
+  },
   {
     id: 'wkxOuvWOpm4',
     title: 'Troll My Friends in Minecraft - by Cruzeiro',
@@ -154,6 +186,34 @@ const GAMING: Video[] = [
   {
     id: 'fXM4U82zH3Q',
     title: 'Rivals in Minecraft... – by Doug',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+  {
+    id: 'gJbR-zomtFE',
+    title: 'GTA 6 Video – by LZ',
+    format: 'long-form',
+    tags: ['GTA 6',],
+    year: 2026,
+  },
+  {
+    id: 'LlMIHseW79o',
+    title: 'GTA Intro – by LZ',
+    format: 'long-form',
+    tags: ['GTA 6',],
+    year: 2026,
+  },
+  {
+    id: '70RoWdXeyvE',
+    title: 'Ultimate Survival Base – by LZ',
+    format: 'long-form',
+    tags: ['MINECRAFT',],
+    year: 2026,
+  },
+  {
+    id: 'oCZTYcQVx3E',
+    title: 'Minecraft Intro – by Samuel',
     format: 'long-form',
     tags: ['MINECRAFT',],
     year: 2026,

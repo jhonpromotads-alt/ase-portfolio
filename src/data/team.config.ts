@@ -10,7 +10,7 @@ export const TEAM_CONFIG: TeamConfig = {
   layout: 'marquee', // troque para 'grid' para voltar à grade estática
   minMembersToScroll: 5, // equipe com menos membros que isso fica parada (ex.: Gaming com 4). Use 4 para esteira no Gaming também
   marquee: {
-    speed: 40, // px/s. Ex.: 20 = bem lento, 35 = suave, 70 = rápido
+    speed: 50, // px/s. Ex.: 20 = bem lento, 35 = suave, 70 = rápido
     direction: 'left',
     cardWidth: 380, // px. Maior = cards maiores (e menos membros na tela)
     pauseOnHover: true,
@@ -103,6 +103,44 @@ export const TEAM: TeamMember[] = [
       linktree: '',
     }),
   },
+  {
+    id: 'th-6',
+    name: 'França',
+    niche: 'talking-head',
+    roles: ['Video Editor',  'Motion Designer',],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1796233588/9f560d41-6b66-4ece-acbe-1b6004bcc2dd.png',
+    photoAlt: 'França',
+    // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
+    // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
+    social: socials({
+      x: 'https://x.com/Francaedit', // PLACEHOLDER
+      instagram: '', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
+      portfolio: 'https://francaeditor.netlify.app/',
+      linktree: '',
+    }),
+  },
+  {
+    id: 'th-7',
+    name: 'Samuel',
+    niche: 'talking-head',
+    roles: ['Video Editor',  'Motion Designer',],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1796233641/foto_perfil_jytlun.png',
+    photoAlt: 'Samuel',
+    // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
+    // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
+    social: socials({
+      x: 'https://x.com/SamPortes_', // PLACEHOLDER
+      instagram: 'https://www.instagram.com/after_samp', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
+      portfolio: '',
+      linktree: '',
+    }),
+  },
+
+              // ── GAMING ────────────────────────────────────────────────────
+
+
   {
     id: 'gm-1',
     name: 'Cruzeiro',
@@ -202,6 +240,40 @@ export const TEAM: TeamMember[] = [
       instagram: '', // PLACEHOLDER
       ytjobs: '', // PLACEHOLDER
       portfolio: '',
+      linktree: '',
+    }),
+  },
+  {
+    id: 'gm-7',
+    name: 'LZ',
+    niche: 'gaming',
+    roles: ['Video Editor',],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1796233559/d9ab5799-e942-42c8-8ff4-94fade6054a2.png',
+    photoAlt: 'LZ',
+    // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
+    // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
+    social: socials({
+      x: 'https://twitter.com/Lz_editor', // PLACEHOLDER
+      instagram: '', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
+      portfolio: 'https://lzportfolio.base44.app',
+      linktree: '',
+    }),
+  },
+  {
+    id: 'gm-8',
+    name: 'João Paulo',
+    niche: 'gaming',
+    roles: ['Video Editor',],
+    photo: 'https://res.cloudinary.com/dylsjobzi/image/upload/v1796233613/4d03dd13-0337-40ae-80d5-bff7efe4621a.png',
+    photoAlt: 'João Paulo',
+    // Redes: preencha o link das que a pessoa tem. Deixe '' (vazio) nas que ela não tem.
+    // Os ícones aparecem na ordem X, Instagram, YT Jobs, Portfolio, Linktree e o card se ajusta sozinho.
+    social: socials({
+      x: 'https://x.com/Hgjgyjjj', // PLACEHOLDER
+      instagram: 'https://www.instagram.com/cellaeditor', // PLACEHOLDER
+      ytjobs: '', // PLACEHOLDER
+      portfolio: 'https://www.behance.net/cellaeditor',
       linktree: '',
     }),
   },
